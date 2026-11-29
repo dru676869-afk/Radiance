@@ -414,8 +414,8 @@ public class MainActivity extends BaseActivity {
         setLaunchEnabled(false);
         binding.launchButton.setOnClickListener(v -> launchGame());
         binding.homeLaunchMenuButton.setOnClickListener(this::showLaunchMenu);
-        binding.selectVersionButton.setOnClickListener(v -> showVersionSelectDialog());
-        DynamicAnim.applyPressScale(binding.selectVersionButton);
+        // Radiance uses one active Minecraft instance; hide the instance picker.
+        binding.selectVersionButton.setVisibility(View.GONE);
         binding.homeInstanceSettingsButton.setOnClickListener(v -> openInstanceSettings());
         DynamicAnim.applyPressScale(binding.homeInstanceSettingsButton);
         styleHomeAccents();
