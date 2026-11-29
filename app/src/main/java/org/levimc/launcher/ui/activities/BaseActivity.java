@@ -245,7 +245,8 @@ public class BaseActivity extends AppCompatActivity {
         bindNavTab(R.id.nav_tab_mods, ModsFullscreenActivity.class);
         bindNavTab(R.id.nav_tab_content, ContentManagementActivity.class);
         bindNavTab(R.id.nav_tab_download, GameDownloadActivity.class);
-        bindNavTab(R.id.nav_tab_instances, InstancesActivity.class);
+        View instancesTab = findViewById(R.id.nav_tab_instances);
+        if (instancesTab != null) instancesTab.setVisibility(View.GONE);
         bindNavTab(R.id.nav_tab_about, AboutActivity.class);
         bindNavTab(R.id.nav_tab_settings, SettingsActivity.class);
 
