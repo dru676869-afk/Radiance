@@ -838,12 +838,14 @@ public class MainActivity extends BaseActivity {
         if (versionManager == null) {
             binding.textMinecraftVersion.setText(getString(R.string.not_found_version));
             InstanceIcons.bind(binding.homeInstanceIcon, null);
+            binding.skinPreview.setActiveInstance(null);
             return;
         }
         GameVersion selectedVersion = versionManager.getSelectedVersion();
         String instanceName = selectedVersion != null ? getInstanceDisplayName(selectedVersion) : null;
         binding.textMinecraftVersion.setText(TextUtils.isEmpty(instanceName) ? getString(R.string.not_found_version) : instanceName);
         InstanceIcons.bind(binding.homeInstanceIcon, selectedVersion);
+        binding.skinPreview.setActiveInstance(selectedVersion);
     }
 
     private boolean isVersionManagerReady() {
