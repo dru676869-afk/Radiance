@@ -249,6 +249,10 @@ public class BaseActivity extends AppCompatActivity {
         bindNavTab(R.id.nav_tab_about, AboutActivity.class);
         bindNavTab(R.id.nav_tab_settings, SettingsActivity.class);
 
+        if (this instanceof MainActivity) setActiveNavTab(R.id.nav_tab_launch);
+        else if (this instanceof ModsFullscreenActivity) setActiveNavTab(R.id.nav_tab_mods);
+        else if (this instanceof ContentManagementActivity) setActiveNavTab(R.id.nav_tab_content);
+
         refreshNavAccountUI();
         refreshNewsBadge();
     }
