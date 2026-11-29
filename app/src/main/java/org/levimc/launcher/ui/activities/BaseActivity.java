@@ -176,8 +176,8 @@ public class BaseActivity extends AppCompatActivity {
     }
 
     private static final int[] NAV_TAB_IDS = {
-            R.id.nav_tab_launch, R.id.nav_tab_download, R.id.nav_tab_instances,
-            R.id.nav_tab_about, R.id.nav_tab_settings
+            R.id.nav_tab_launch, R.id.nav_tab_mods, R.id.nav_tab_content,
+            R.id.nav_tab_download, R.id.nav_tab_instances, R.id.nav_tab_about, R.id.nav_tab_settings
     };
 
     private void setupBaseNavBar() {
@@ -242,6 +242,8 @@ public class BaseActivity extends AppCompatActivity {
         }
 
         bindNavTab(R.id.nav_tab_launch, MainActivity.class);
+        bindNavTab(R.id.nav_tab_mods, ModsFullscreenActivity.class);
+        bindNavTab(R.id.nav_tab_content, ContentManagementActivity.class);
         bindNavTab(R.id.nav_tab_download, GameDownloadActivity.class);
         bindNavTab(R.id.nav_tab_instances, InstancesActivity.class);
         bindNavTab(R.id.nav_tab_about, AboutActivity.class);
@@ -277,7 +279,7 @@ public class BaseActivity extends AppCompatActivity {
     private void styleNavTab(@Nullable View view, boolean active) {
         if (!(view instanceof TextView)) return;
         TextView tab = (TextView) view;
-        int iconSize = getResources().getDimensionPixelSize(R.dimen.levi_navbar_icon_size);
+        int iconSize = (int) (20 * getResources().getDisplayMetrics().density + 0.5f);
         android.graphics.drawable.Drawable[] icons = tab.getCompoundDrawablesRelative();
         for (android.graphics.drawable.Drawable icon : icons) {
             if (icon != null) icon.setBounds(0, 0, iconSize, iconSize);

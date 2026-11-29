@@ -1,60 +1,60 @@
 <resources>
     <!-- Palette aligned with LeviLauncher for Windows (emerald brand, zinc neutrals).
          values-night/colors.xml holds the dark values. -->
-    <color name="primary">#10B981</color>
-    <color name="on_primary">#FFFFFF</color>
+    <color name="primary">#FFB000</color>
+    <color name="on_primary">#17110A</color>
 
-    <color name="secondary">#059669</color>
-    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary">#FF8A00</color>
+    <color name="on_secondary">#17110A</color>
 
-    <color name="primary_container">#E8F5E9</color>
-    <color name="on_primary_container">#047857</color>
+    <color name="primary_container">#3A2600</color>
+    <color name="on_primary_container">#FFD36A</color>
 
-    <color name="tertiary">#0284C7</color>
-    <color name="on_tertiary">#FFFFFF</color>
-    <color name="external_mod_ad">#E65100</color>
+    <color name="tertiary">#FFC247</color>
+    <color name="on_tertiary">#17110A</color>
+    <color name="external_mod_ad">#FF8A00</color>
 
-    <color name="error">#EF4444</color>
-    <color name="on_error">#FFFFFF</color>
+    <color name="error">#F87171</color>
+    <color name="on_error">#17110A</color>
 
-    <color name="background">#F8FFF0</color>
-    <color name="surface">#F1F8E9</color>
-    <color name="surface_variant">#E8F5E9</color>
-    <color name="on_background">#27272A</color>
-    <color name="on_surface">#27272A</color>
-    <color name="on_surface_variant">#047857</color>
+    <color name="background">#090909</color>
+    <color name="surface">#14110C</color>
+    <color name="surface_variant">#211A0D</color>
+    <color name="on_background">#FFF7E6</color>
+    <color name="on_surface">#FFF7E6</color>
+    <color name="on_surface_variant">#FFC247</color>
 
-    <color name="outline">#BDBDBD</color>
+    <color name="outline">#49320D</color>
     <color name="white">#FFFFFF</color>
-    <color name="divider">#E0E0E0</color>
+    <color name="divider">#30230D</color>
 
     <color name="scrim">#66000000</color>
 
-    <color name="glow_green">#34D399</color>
-    <color name="glow_cyan">#06B6D4</color>
+    <color name="glow_green">#FFB000</color>
+    <color name="glow_cyan">#FF8A00</color>
 
-    <color name="abi_label_text">#000000</color>
-    <color name="accent_text">#059669</color>
+    <color name="abi_label_text">#FFF7E6</color>
+    <color name="accent_text">#FFB000</color>
 
-    <color name="text_primary">#27272A</color>
-    <color name="text_secondary">#52525B</color>
-    <color name="qa_icon_color">#27272A</color>
-    <color name="ic_launcher_adaptive_back">#F6F3EA</color>
+    <color name="text_primary">#FFF7E6</color>
+    <color name="text_secondary">#B9AA8D</color>
+    <color name="qa_icon_color">#FFF7E6</color>
+    <color name="ic_launcher_adaptive_back">#090909</color>
 
     <!-- Launcher UI tokens (Windows: surface / default / segment / border / input). -->
-    <color name="ui_chrome">@color/background</color>
-    <color name="ui_default">@color/surface_variant</color>
+    <color name="ui_chrome">#100D08</color>
+    <color name="ui_default">#211A0D</color>
     <color name="ui_segment">@color/primary</color>
-    <color name="ui_border">@color/outline</color>
-    <color name="ui_input">@color/surface_variant</color>
-    <color name="ui_strip">@color/surface</color>
-    <color name="ui_muted">#71717A</color>
-    <color name="ui_heading">#059669</color>
-    <color name="ui_card_surface">@color/surface</color>
+    <color name="ui_border">#49320D</color>
+    <color name="ui_input">#211A0D</color>
+    <color name="ui_strip">#14110C</color>
+    <color name="ui_muted">#B9AA8D</color>
+    <color name="ui_heading">#FFB000</color>
+    <color name="ui_card_surface">#14110C</color>
     <color name="ui_card_stroke">@android:color/transparent</color>
     <color name="ui_inner_card_stroke">@android:color/transparent</color>
-    <color name="ui_danger">#C52F3B</color>
-    <color name="ui_danger_soft">#FDE8E8</color>
-    <color name="ui_warning_soft">#FFF8E6</color>
-    <color name="ui_warning">#B45309</color>
+    <color name="ui_danger">#F87171</color>
+    <color name="ui_danger_soft">#3A1D1F</color>
+    <color name="ui_warning_soft">#33270F</color>
+    <color name="ui_warning">#FFC247</color>
 </resources>
