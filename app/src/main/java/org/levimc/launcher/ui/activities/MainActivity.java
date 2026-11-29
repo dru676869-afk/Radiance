@@ -407,6 +407,10 @@ public class MainActivity extends BaseActivity {
 
     @SuppressLint({"ClickableViewAccessibility", "UnsafeIntentLaunch"})
     private void initListeners() {
+        // These tools now have dedicated sidebar destinations instead of launch-dashboard cards.
+        binding.modCard.setVisibility(View.GONE);
+        binding.contentMgmtCard.setVisibility(View.GONE);
+        binding.miscCard.setVisibility(View.GONE);
         setLaunchEnabled(false);
         binding.launchButton.setOnClickListener(v -> launchGame());
         binding.homeLaunchMenuButton.setOnClickListener(this::showLaunchMenu);
