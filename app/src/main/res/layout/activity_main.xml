@@ -12,6 +12,8 @@
                 <com.google.android.material.button.MaterialButton android:id="@+id/home_instance_settings_button" style="@style/Widget.Levi.Button.Icon" android:layout_width="48dp" android:layout_height="44dp" android:layout_marginStart="8dp" android:contentDescription="@string/instance_settings_title" android:tooltipText="@string/instance_settings_title" app:icon="@drawable/ic_instance_gears" app:iconSize="20dp" app:backgroundTint="@android:color/transparent" app:strokeWidth="0dp" />
             </LinearLayout>FrameLayout>
         </LinearLayout>
+        <TextView android:id="@+id/loader_chip" style="@style/Widget.Levi.Tag.Accent" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+        <ProgressBar android:id="@+id/progress_loader" style="?android:attr/progressBarStyleSmall" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
         <LinearLayout android:id="@+id/select_version_button" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone">
             <ImageView android:id="@+id/home_instance_icon" android:layout_width="0dp" android:layout_height="0dp" />
             <TextView android:id="@+id/text_minecraft_version" android:layout_width="0dp" android:layout_height="0dp" />
