@@ -53,7 +53,10 @@ public final class NativeImageGuard {
         if (!NativeBridgeHelper.ensureGxCoreLoaded()) {
             throw new IOException("Failed to load native image preparation");
         }
-        if (!NativeBridgeHelper.rewriteImage(stagedFile.getAbsolutePath(), stagedFile.getAbsolutePath())) {
+        // Match process(): only rewrite images that the native scanner identifies as
+        // needing preparation. Clean ELF libraries must be copied through unchanged.
+        if (scan(stagedFile)
+                && !NativeBridgeHelper.rewriteImage(stagedFile.getAbsolutePath(), stagedFile.getAbsolutePath())) {
             throw new IOException("Failed to prepare native library: " + output.getName());
         }
         try (RandomAccessFile file = new RandomAccessFile(stagedFile, "rw")) {
