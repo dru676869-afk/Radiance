@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.os.Handler
 import android.os.Looper
+import android.util.Log
 import org.json.JSONObject
 import org.levimc.launcher.core.minecraft.LauncherApplication
 import androidx.core.content.edit
@@ -14,6 +15,8 @@ import androidx.annotation.Keep
 
 @Keep
 object NativeBridgeHelper {
+    private const val TAG = "NativeBridgeHelper"
+
     @Volatile
     private var gxcoreLoaded = false
 
@@ -35,7 +38,8 @@ object NativeBridgeHelper {
                     System.loadLibrary("gxcore")
                     gxcoreLoaded = true
                     true
-                } catch (_: Throwable) {
+                } catch (error: Throwable) {
+                    Log.e(TAG, "Failed to load libgxcore.so", error)
                     false
                 }
             }
